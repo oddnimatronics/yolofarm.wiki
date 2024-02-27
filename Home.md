@@ -1,11 +1,11 @@
 # AI Multidisciplinary Project
 
-Code: CO3107
-Semester: 232
-No. of actual credit: 0
-No. of tuition credits: 1
-Status: In progress
-Type: Elective B
+- Code: CO3107
+- Semester: 232
+- No. of actual credit: 0
+- No. of tuition credits: 1
+- Status: In progress
+- Type: Elective B
 
 # Phần cứng
 
