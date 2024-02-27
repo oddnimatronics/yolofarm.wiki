@@ -50,8 +50,8 @@ Tích hợp vào 3 tính năng phần cứng bôi đậm
 
 ---
 
-[Các nhóm nhiệm vụ ]
+# Các nhóm nhiệm vụ 
 
-Mạch điện & vdk
+- Mạch điện & vdk
 
-Những thứ còn lại =)))
+- Những thứ còn lại =)))
