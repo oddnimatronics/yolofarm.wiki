@@ -1,15 +1,8 @@
-# AI Multidisciplinary Project
+# VERI SMART YOLOFARM
 
-- Code: CO3107
-- Semester: 232
-- No. of actual credit: 0
-- No. of tuition credits: 1
-- Status: In progress
-- Type: Elective B
+# Features
 
-# Phần cứng
-
-### Chức năng cơ sở (cả 2 phiên bản)
+### IoT smart farming
 
 | Chức năng | Thiết bị |
 | --- | --- |
@@ -18,7 +11,7 @@
 | Hiển thị | LCD 16x2 |
 | Báo hiệu | RGB LED |
 
-### Chức năng mở rộng
+### Assistant robot
 
 | Chức năng | Thiết bị | Phiên bản |
 | --- | --- | --- |
@@ -31,27 +24,3 @@
 | Đóng/mở cửa tự động | Servo MG-90S | V2 |
 | Nhận diện khuôn mặt | Camera điện thoại/laptop | V2 |
 | Nhận diện giọng nói | Micro điện thoại/laptop | V2 |
-
----
-
-# Phần mềm
-
-### Cloud server
-
-Real-time update (every 5s)
-
-### User application/GUI
-
-Hiển thị đầy đủ và trực quan các thông tin
-
-### AI
-
-Tích hợp vào 3 tính năng phần cứng bôi đậm
-
----
-
-# Các nhóm nhiệm vụ 
-
-- Mạch điện & vdk
-
-- Những thứ còn lại =)))
