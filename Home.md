@@ -1,1 +1,1 @@
-Welcome to the yolofarm wiki!
+This farm very smart
