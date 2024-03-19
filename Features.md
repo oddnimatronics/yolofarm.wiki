@@ -1,8 +1,4 @@
-# VERI SMART YOLOFARM
-
-# Features
-
-### IoT smart farming
+# IoT smart farming
 
 | Chức năng | Thiết bị |
 | --- | --- |
@@ -11,7 +7,7 @@
 | Hiển thị | LCD 16x2 |
 | Báo hiệu | RGB LED |
 
-### Assistant robot
+# Assistant robot
 
 | Chức năng | Thiết bị | Phiên bản |
 | --- | --- | --- |
